@@ -1,0 +1,98 @@
+@font-face {
+  font-family: 'Mona Sans';
+  src: url('Mona-Sans.woff2') format('woff2-variations');
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+}
+
+body{
+    align-items: center;
+    background: url('https://brasil.perfil.com/wp-content/uploads/2024/06/Abre-PERFIL-BRASIL-2024-06-07T123216.022.jpg');
+    
+}   
+
+main{
+    display: flex;
+    justify-content: space-around;
+    min-height: 400px;
+   
+}
+
+section{
+    display: flex;
+    justify-content: space-evenly;
+
+    
+}
+
+.face{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #781cad;
+    width: 400px;
+    height: 200px;
+    box-shadow: 0px 2px 4px 0px;
+    margin-top: 100px;
+}
+
+h1{
+    font-family: 'Mona-Sans', sans-serif;
+    color: #fff;
+}
+
+.pedra{
+    border: none;
+    width: 90px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.pedra:hover{
+    transform: scale(1.2);
+}
+
+.bingo{
+    background-color: rgb(3, 5, 4);
+    min-height: 300px;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    align-self: center;
+}
+/*
+table{
+    display: flex;
+    background-color: #781cad;
+    color: #fff;
+    width: 700px;
+    height: 400px;
+    justify-content: space-around;
+}
+*/
+.val{
+    display: flex;
+    flex-direction: column;
+}
+
+#aaa{
+    display: flex;
+}
+
+.valores{
+    display: flex;
+    color: #fff;
+    flex: 1;
+    width: 70%;
+    height: 100%;
+    justify-content: space-around;
+}
+
+#colunas{
+    display: flex;
+    flex-direction: column;
+}

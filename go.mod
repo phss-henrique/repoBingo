@@ -1,0 +1,3 @@
+module doBebelo
+
+go 1.25.6
